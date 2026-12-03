@@ -32,8 +32,8 @@ No closed positions today.
 - Highest chance of ending past the soft loss limit: 0.0%
 
 ## Benchmarks for the day
-- SOXX buy-and-hold, prior close to close: +4.29%
-- SOXX open to close (the session an intraday book can trade): +3.71%
+- SOXX buy-and-hold, prior close to close: +4.30%
+- SOXX open to close (the session an intraday book can trade): +3.76%
 - S0 control sleeve: +0.00%
 - Placebo (T6 control): 0.00
 - "Do nothing" (the day's entries held untouched to the close): not available
