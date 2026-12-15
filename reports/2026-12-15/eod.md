@@ -26,14 +26,14 @@ No closed positions today.
 - Agent since Stage 2: +1.1 bps a side (standard error 0.6, 66 exits; entries +0.2 bps, exits +2.0 bps)
 
 ## Book risk (measured each cycle; only the net exposure is a limit)
-- Cycles measured: 3
+- Cycles measured: 14
 - Peak net SOXX exposure: +0.0% of equity (cap 80%)
 - Largest simulated loss to the close, at 5% probability with no stop holding: 0.00
 - Highest chance of ending past the soft loss limit: 0.0%
 
 ## Benchmarks for the day
-- SOXX buy-and-hold, prior close to close: +0.70%
-- SOXX open to close (the session an intraday book can trade): +0.05%
+- SOXX buy-and-hold, prior close to close: -0.77%
+- SOXX open to close (the session an intraday book can trade): -1.40%
 - S0 control sleeve: +0.00%
 - Placebo (T6 control): 0.00
 - "Do nothing" (the day's entries held untouched to the close): not available
@@ -46,15 +46,15 @@ No Reviewer narration today: nothing to grade today (no proposals and no closed 
 - New positions: 0/6
 - Turnover: 0.00 / 151,206.53 cap
 - Invalidation adherence: not available (no closes today)
-- Incidents today: 9
+- Incidents today: 20
 - Calibration (all-time):
   - [0.25, 0.50]: 52.0% win rate, n=25
   - [0.50, 0.75]: 31.1% win rate, n=45
 
 ## Monitor cadence
-- Checks today: 3
-- Average gap between checks: 14.0m
-- Longest gap between checks: 22.1m
+- Checks today: 14
+- Average gap between checks: 27.5m
+- Longest gap between checks: 30.4m
 
 ## Proposed playbook changes
 No Reviewer narration today: nothing to grade today (no proposals and no closed trades).
